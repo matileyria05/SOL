@@ -18,6 +18,10 @@ window.SOL = {
   // Equipo: se muestra en "Equipo". Foto opcional (ruta dentro de img/equipo/).
   // { nombre: "Nombre Apellido", rol: "Agente inmobiliario", foto: "img/equipo/nombre.jpg" }
   equipo: [
-    { nombre: "Lucas Leyría", rol: "Broker, martillero y corredor público" }
+    { nombre: "Lucas Leyría", rol: "Broker, martillero y corredor público" },
+    { nombre: "Fernando Neri", rol: "Manager" },
+    { nombre: "Amneris Diaz", rol: "Legales: abogada, escribana y coach legal inmobiliaria" },
+    { nombre: "Matías Leyría", rol: "Contables, asesoramiento, contenidos e internet" },
+    { nombre: "Ana María Rizzi", rol: "Recepción y organización" }
   ]
 };

@@ -257,6 +257,9 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--negr
 @media (max-width: 480px) {
   .formulario .fila { grid-template-columns: 1fr; gap: 0; }
   .datos div { grid-template-columns: 1fr; gap: .2rem; }
+  /* con cinco o más personas, de a dos por fila para no hacer tan largo el scroll */
+  .personas { grid-template-columns: 1fr 1fr; gap: 2rem 1rem; }
+  .persona-inicial { font-size: 2.5rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
