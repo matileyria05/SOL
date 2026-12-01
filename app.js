@@ -49,8 +49,13 @@
   document.querySelectorAll("[data-enlace]").forEach(function (el) {
     var url = D[el.getAttribute("data-enlace")];
     if (url) el.href = url;
+    else if (el.hasAttribute("data-opcional")) el.hidden = true;
     else { el.removeAttribute("target"); el.href = "#contacto"; }
   });
+  // Textos que dependen de si hay un dato: data-con se ve si está, data-sin si falta
+  document.querySelectorAll("[data-con]").forEach(function (el) { el.hidden = !D[el.getAttribute("data-con")]; });
+  document.querySelectorAll("[data-sin]").forEach(function (el) { el.hidden = !!D[el.getAttribute("data-sin")]; });
+
   document.querySelectorAll("[data-falta]").forEach(function (el) {
     var clave = el.getAttribute("data-falta");
     if (D[clave]) el.remove();

@@ -7,10 +7,10 @@ window.SOL = {
   telefono: "11 3597-6731",
   telefonoLink: "+5491135976731", // para llamar tocando el número: +54 9 y el número sin 0 ni 15
   whatsapp: "5491135976731", // solo números, con 549 y característica
-  mail: "info@remax-sol.com.ar",
+  mail: "sol@remax.com.ar",   // casilla oficial que dio RAU; info@remax-sol.com.ar se reenvía ahí
   instagram: null,        // usuario sin @: "remaxsol"
   horario: "Lunes a viernes de 9:30 a 19 h. Sábados de 10 a 13 h.",
-  portalRemax: null,      // enlace a la página de la oficina en remax.com.ar
+  portalRemax: null,      // "https://www.remax.com.ar/sol" cuando RAU la active (hasta entonces el botón no se muestra)
   mapa: "https://www.google.com/maps/search/?api=1&query=Av.+Am%C3%A9rica+256,+S%C3%A1enz+Pe%C3%B1a,+Buenos+Aires",
   martillero: "Lucas Leyría",
   matricula: "CSM 3040",
