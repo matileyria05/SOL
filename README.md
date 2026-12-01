@@ -26,6 +26,8 @@ El manual de marca pide que la portada de todo sitio REMAX muestre el nombre de 
 - **Dirección:** [remax-sol.pages.dev](https://remax-sol.pages.dev), proyecto de Cloudflare Pages `remax-sol`, conectado a la rama `main` de este repositorio. Cada cambio que se sube se publica solo.
 - **Dominio:** `remax-sol.com.ar`, agregado a la misma cuenta de Cloudflare y delegado desde NIC Argentina a `gloria.ns.cloudflare.com` y `kaiser.ns.cloudflare.com`. Se conecta en el proyecto, en *Dominios personalizados* (`remax-sol.com.ar` y `www.remax-sol.com.ar`).
 
+- **Mail:** el oficial es `sol@remax.com.ar` (casilla de Gmail que dio RAU). `info@remax-sol.com.ar` existe como reenvío: en Cloudflare, Email Routing de `remax-sol.com.ar`, una regla manda todo lo que llega a `info@` a `sol@remax.com.ar`. Para cambiar el destino: agregar y verificar la dirección nueva en *Dirección de destino*, borrar la regla de `info` y crearla de nuevo (las reglas no se editan, se eliminan y se crean).
+
 ## Publicar en Cloudflare Pages (una sola vez)
 
 1. En [dash.cloudflare.com](https://dash.cloudflare.com): Workers & Pages → Create → *Continúa en Pages* (el flujo de Pages, no el de Workers) → *Import an existing Git repository* → elegir el repositorio `SOL`.
