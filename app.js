@@ -34,7 +34,7 @@
     if (clave === "mail") {
       a = document.createElement("a"); a.href = "mailto:" + valor; a.textContent = valor;
     } else if (clave === "telefono") {
-      a = document.createElement("a"); a.href = "tel:" + valor.replace(/[^\d+]/g, ""); a.textContent = valor;
+      a = document.createElement("a"); a.href = "tel:" + (D.telefonoLink || valor.replace(/[^\d+]/g, "")); a.textContent = valor;
     } else if (clave === "instagram") {
       a = document.createElement("a"); a.href = "https://www.instagram.com/" + valor.replace(/^@/, "");
       a.target = "_blank"; a.rel = "noopener"; a.textContent = "@" + valor.replace(/^@/, "");

@@ -5,6 +5,7 @@ window.SOL = {
   nombre: "REMAX SOL",
   direccion: "Av. América 256, Sáenz Peña",
   telefono: "11 3597-6731",
+  telefonoLink: "+5491135976731", // para llamar tocando el número: +54 9 y el número sin 0 ni 15
   whatsapp: "5491135976731", // solo números, con 549 y característica
   mail: null,             // ej.: "info@remax-sol.com.ar"
   instagram: null,        // usuario sin @: "remaxsol"
