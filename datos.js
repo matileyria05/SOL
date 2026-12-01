@@ -7,7 +7,7 @@ window.SOL = {
   telefono: "11 3597-6731",
   telefonoLink: "+5491135976731", // para llamar tocando el número: +54 9 y el número sin 0 ni 15
   whatsapp: "5491135976731", // solo números, con 549 y característica
-  mail: null,             // ej.: "info@remax-sol.com.ar"
+  mail: "info@remax-sol.com.ar",
   instagram: null,        // usuario sin @: "remaxsol"
   horario: "Lunes a viernes de 9:30 a 19 h. Sábados de 10 a 13 h.",
   portalRemax: null,      // enlace a la página de la oficina en remax.com.ar

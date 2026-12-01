@@ -12,6 +12,6 @@ Cumplir el manual de marca de REMAX (resumen en `intranet-sol/MARCA.md`): REMAX 
 
 ## Contenido
 - Español rioplatense con voseo, tono cercano y claro.
-- Broker y martillero responsable: Lucas Leyría, matrícula CSM 3040. Oficina: Av. América 256, Sáenz Peña. Teléfono y WhatsApp: 11 3597-6731.
+- Broker y martillero responsable: Lucas Leyría, matrícula CSM 3040. Oficina: Av. América 256, Sáenz Peña. Teléfono y WhatsApp: 11 3597-6731. Mail: info@remax-sol.com.ar (se reenvía con Email Routing de Cloudflare).
 - Los datos que no se conocen quedan en `null` en `datos.js`: se ven como "A confirmar", salvo los opcionales (como Instagram), que se ocultan.
 - No publicar datos personales de clientes ni de terceros. Fotos del equipo solo con permiso de cada persona.
