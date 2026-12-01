@@ -29,6 +29,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; display: block; }
+[hidden] { display: none !important; }
 a { color: var(--azul); }
 :focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
 

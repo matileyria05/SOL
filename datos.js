@@ -3,20 +3,20 @@
 // como "a confirmar". Antes de publicar con dominio propio, completar todo.
 window.SOL = {
   nombre: "REMAX SOL",
-  direccion: null,        // ej.: "Av. Siempreviva 742, Vicente López"
-  telefono: null,         // ej.: "011 4000-0000"
-  whatsapp: null,         // solo números, con 549 y característica: "5491140000000"
+  direccion: "Av. América 256, Sáenz Peña",
+  telefono: "11 3597-6731",
+  whatsapp: "5491135976731", // solo números, con 549 y característica
   mail: null,             // ej.: "info@remax-sol.com.ar"
   instagram: null,        // usuario sin @: "remaxsol"
-  horario: null,          // ej.: "Lunes a viernes de 9:30 a 19, sábados de 10 a 13"
+  horario: "De 9:30 a 19 h",
   portalRemax: null,      // enlace a la página de la oficina en remax.com.ar
-  mapa: null,             // enlace de Google Maps a la oficina
-  martillero: "Lucas Leyria",
-  matricula: "3031",
+  mapa: "https://www.google.com/maps/search/?api=1&query=Av.+Am%C3%A9rica+256,+S%C3%A1enz+Pe%C3%B1a,+Buenos+Aires",
+  martillero: "Lucas Leyría",
+  matricula: "CSM 3040",
 
   // Equipo: se muestra en "Equipo". Foto opcional (ruta dentro de img/equipo/).
   // { nombre: "Nombre Apellido", rol: "Agente inmobiliario", foto: "img/equipo/nombre.jpg" }
   equipo: [
-    { nombre: "Lucas Leyria", rol: "Broker, martillero y corredor público" }
+    { nombre: "Lucas Leyría", rol: "Broker, martillero y corredor público" }
   ]
 };

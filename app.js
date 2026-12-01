@@ -24,7 +24,12 @@
     var clave = el.getAttribute("data-dato");
     var valor = D[clave];
     el.textContent = "";
-    if (!valor) { el.appendChild(pendiente(clave)); return; }
+    if (!valor) {
+      // Dato opcional sin cargar: se oculta su fila en vez de mostrar "A confirmar"
+      if (el.hasAttribute("data-opcional")) { (el.closest("div") || el).hidden = true; return; }
+      el.appendChild(pendiente(clave));
+      return;
+    }
     var a;
     if (clave === "mail") {
       a = document.createElement("a"); a.href = "mailto:" + valor; a.textContent = valor;
