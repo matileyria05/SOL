@@ -26,7 +26,7 @@
     el.textContent = "";
     if (!valor) {
       // Dato opcional sin cargar: se oculta su fila en vez de mostrar "A confirmar"
-      if (el.hasAttribute("data-opcional")) { (el.closest("div") || el).hidden = true; return; }
+      if (el.hasAttribute("data-opcional")) { (el.closest("div") || el).remove(); return; }
       el.appendChild(pendiente(clave));
       return;
     }
@@ -49,12 +49,12 @@
   document.querySelectorAll("[data-enlace]").forEach(function (el) {
     var url = D[el.getAttribute("data-enlace")];
     if (url) el.href = url;
-    else if (el.hasAttribute("data-opcional")) el.hidden = true;
+    else if (el.hasAttribute("data-opcional")) el.remove();
     else { el.removeAttribute("target"); el.href = "#contacto"; }
   });
   // Textos que dependen de si hay un dato: data-con se ve si está, data-sin si falta
-  document.querySelectorAll("[data-con]").forEach(function (el) { el.hidden = !D[el.getAttribute("data-con")]; });
-  document.querySelectorAll("[data-sin]").forEach(function (el) { el.hidden = !!D[el.getAttribute("data-sin")]; });
+  document.querySelectorAll("[data-con]").forEach(function (el) { if (!D[el.getAttribute("data-con")]) el.remove(); });
+  document.querySelectorAll("[data-sin]").forEach(function (el) { if (D[el.getAttribute("data-sin")]) el.remove(); else el.hidden = false; });
 
   document.querySelectorAll("[data-falta]").forEach(function (el) {
     var clave = el.getAttribute("data-falta");
