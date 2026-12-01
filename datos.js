@@ -9,7 +9,7 @@ window.SOL = {
   whatsapp: "5491135976731", // solo números, con 549 y característica
   mail: null,             // ej.: "info@remax-sol.com.ar"
   instagram: null,        // usuario sin @: "remaxsol"
-  horario: "De 9:30 a 19 h",
+  horario: "Lunes a viernes de 9:30 a 19 h. Sábados de 10 a 13 h.",
   portalRemax: null,      // enlace a la página de la oficina en remax.com.ar
   mapa: "https://www.google.com/maps/search/?api=1&query=Av.+Am%C3%A9rica+256,+S%C3%A1enz+Pe%C3%B1a,+Buenos+Aires",
   martillero: "Lucas Leyría",
