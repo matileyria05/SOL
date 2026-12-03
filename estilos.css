@@ -214,6 +214,7 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--negr
 .pie-marca { color: var(--blanco); font-weight: 700; font-size: 1.1rem; margin-bottom: .75rem !important; }
 .pie .pendiente { background: #3a4a5c; color: var(--blanco); }
 .sep { color: #666; margin: 0 .4rem; }
+.disclaimer { margin-top: 1rem !important; max-width: 70ch; font-size: .85rem; line-height: 1.5; }
 .leyenda { margin-top: 1.25rem !important; color: var(--blanco); }
 
 /* política de privacidad */
@@ -225,7 +226,7 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--negr
 .legal h2 { font-size: 1.35rem; letter-spacing: -.01em; margin: 2.5rem 0 .75rem; }
 .legal p { max-width: 42rem; }
 .pie-enlaces { margin-top: 1rem !important; }
-.pie-enlaces a { color: var(--blanco); }
+.pie a, .pie-enlaces a { color: var(--blanco); }
 
 /* ---------- celular ---------- */
 @media (max-width: 860px) {

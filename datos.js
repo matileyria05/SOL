@@ -14,6 +14,8 @@ window.SOL = {
   mapa: "https://www.google.com/maps/search/?api=1&query=Av.+Am%C3%A9rica+256,+S%C3%A1enz+Pe%C3%B1a,+Buenos+Aires",
   martillero: "Lucas Leyría",
   matricula: "CSM 3040",
+  corredorCaba: "Ricardo Alejandro Portal", // corredor para operaciones en la Ciudad de Buenos Aires
+  matriculaCaba: "CUCICBA 8479",
 
   // Equipo: se muestra en "Equipo". Foto opcional (ruta dentro de img/equipo/).
   // { nombre: "Nombre Apellido", rol: "Agente inmobiliario", foto: "img/equipo/nombre.jpg" }

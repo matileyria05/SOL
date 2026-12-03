@@ -21,6 +21,16 @@ Los formularios de tasación y de agentes no guardan datos en ningún servidor: 
 
 El manual de marca pide que la portada de todo sitio REMAX muestre el nombre de la oficina, su dirección, teléfono y mail, y la leyenda de independencia. Completar en `datos.js` por lo menos `direccion`, `telefono`, `mail`, `whatsapp` y `portalRemax`, y agregar el logo oficial cuando RAU lo entregue.
 
+## Aprobación de RAU (diciembre de 2026)
+
+RAU pide revisar y aprobar la web de cada oficina **antes** de que se publique abiertamente. Mientras tanto:
+
+- **No se indexa:** `_headers` manda `X-Robots-Tag: noindex` en todas las páginas. Cuando RAU apruebe, borrar esa línea y pedir en Google Search Console que se vuelva a indexar.
+- **Queda privada:** en Cloudflare Zero Trust → Access → Applications → *Add an application* → *Self-hosted*. Nombre: "Web SOL (revisión RAU)". Destinos: `remax-sol.com.ar`, `www.remax-sol.com.ar` y `remax-sol.pages.dev`. Política *Allow* con los mails del staff y de los revisores de RAU (`marco@remax.com.ar`, `silvina@remax.com.ar` y `matias@remax.com.ar`). Método de ingreso: *One-time PIN*. Cuando RAU apruebe, borrar la aplicación.
+- **Se pide la aprobación** mandando el enlace a esos tres mails. Lo que revisan: logo de la oficina actualizado a la imagen 2026, REMAX sin barra, y en la portada dirección, teléfono, mail, datos completos del corredor responsable y el disclaimer legal vigente.
+
+Requisitos del manual de RAU que ya cumple: no tiene buscador propio (el botón de propiedades lleva al listado de la oficina en www.remax.com.ar), tiene enlace a www.remax.com.ar, muestra el corredor y su matrícula, el disclaimer legal y la leyenda de independencia. Falta el logo oficial 2026 con el nombre de la oficina.
+
 ## Cómo quedó publicada (noviembre de 2026)
 
 - **Dirección:** [remax-sol.pages.dev](https://remax-sol.pages.dev), proyecto de Cloudflare Pages `remax-sol`, conectado a la rama `main` de este repositorio. Cada cambio que se sube se publica solo.
