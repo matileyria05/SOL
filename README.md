@@ -1,6 +1,6 @@
 # Web pública de REMAX SOL
 
-Sitio de la oficina para clientes y futuros agentes: propiedades (enlace al portal REMAX), pedido de tasación, sumate como agente, equipo y contacto. Es HTML estático, sin paso de compilación, y se publica en Cloudflare Pages. La intranet de agentes está en el repositorio `intranet-sol`.
+Sitio de la oficina para clientes y futuros agentes: propiedades (enlace al portal REMAX), pedido de ACM (análisis comparativo de mercado; en REMAX no se habla de tasaciones ni se ofrecen sin cargo), sumate como agente, equipo y contacto. Es HTML estático, sin paso de compilación, y se publica en Cloudflare Pages. La intranet de agentes está en el repositorio `intranet-sol`.
 
 ## Archivos
 
@@ -15,7 +15,7 @@ Sitio de la oficina para clientes y futuros agentes: propiedades (enlace al port
 
 ## Formularios
 
-Los formularios de tasación y de agentes no guardan datos en ningún servidor: arman el mensaje y lo abren en el WhatsApp de la oficina (o en el mail, si no hay WhatsApp cargado). La persona lo envía desde su teléfono.
+Los formularios de ACM y de agentes no guardan datos en ningún servidor: arman el mensaje y lo abren en el WhatsApp de la oficina (o en el mail, si no hay WhatsApp cargado). La persona lo envía desde su teléfono.
 
 ## Antes de publicar con dominio propio
 

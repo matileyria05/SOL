@@ -152,7 +152,7 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--fuer
 .propiedades { background: var(--superficie); }
 .propiedades-acciones { display: flex; flex-wrap: wrap; gap: 1rem; }
 
-/* tasación */
+/* ACM */
 .pasos { list-style: none; counter-reset: paso; padding: 0; margin: 0; max-width: 36rem; }
 .pasos li {
   counter-increment: paso; position: relative;
