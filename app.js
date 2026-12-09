@@ -19,6 +19,15 @@
     return e;
   }
 
+  // Logo oficial de la oficina: reemplaza el nombre en texto del encabezado
+  if (D.logo) {
+    document.querySelectorAll(".marca").forEach(function (el) {
+      var img = document.createElement("img");
+      img.src = D.logo; img.alt = D.nombre || "REMAX SOL";
+      el.textContent = ""; el.appendChild(img);
+    });
+  }
+
   // Textos de datos.js
   document.querySelectorAll("[data-dato]").forEach(function (el) {
     var clave = el.getAttribute("data-dato");
