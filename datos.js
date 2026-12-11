@@ -5,7 +5,7 @@ window.SOL = {
   nombre: "REMAX SOL",
   // Logo oficial de la oficina (REMAX con el globo + SOL), tal como lo manda RAU, para fondo claro.
   // Ej.: "img/logo-oficina.svg". Mientras esté en null, el encabezado muestra el nombre en texto plano.
-  logo: null,
+  logo: "img/logo-oficina.svg",
   direccion: "Av. América 256, Sáenz Peña",
   telefono: "11 3597-6731",
   telefonoLink: "+5491135976731", // para llamar tocando el número: +54 9 y el número sin 0 ni 15

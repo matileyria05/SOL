@@ -50,7 +50,8 @@ a { color: var(--azul); }
 }
 /* Sin el archivo oficial, el nombre va en texto plano: no se imita el logo. */
 .marca { font-weight: 600; font-size: 1.05rem; color: var(--negro); text-decoration: none; }
-.marca img { display: block; height: 2.4rem; width: auto; }
+.marca img { display: block; height: 3.2rem; width: auto; }
+@media (max-width: 700px) { .marca img { height: 2.8rem; } }
 .menu { display: flex; gap: 1.75rem; align-items: center; }
 .menu a {
   color: var(--carbon); text-decoration: none; font-weight: 500; font-size: .95rem;
