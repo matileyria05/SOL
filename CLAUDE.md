@@ -8,7 +8,7 @@ Sitio público de REMAX SOL. Lo administra el equipo de la oficina desde el chat
 3. Commit y push a `main`. Cloudflare Pages publica solo.
 
 ## Marca
-Cumplir el manual de marca de REMAX (resumen en `intranet-sol/MARCA.md`): REMAX sin barra; REMAX solo lleva ® una vez por pieza, "REMAX SOL" nunca; no imitar el logo con una tipografía (archivo oficial o nombre en texto plano); solo colores de la paleta; Montserrat en la web; el sol va en rojo primario y separado del nombre. La portada muestra nombre, dirección, teléfono, mail, el corredor responsable con su matrícula (y el de CABA), el disclaimer legal de RAU, un enlace a www.remax.com.ar y "Cada oficina es de propiedad y gestión independiente." Antes de abrirla al público, RAU la tiene que aprobar (ver README).
+Cumplir el manual de marca de REMAX (resumen en `intranet-sol/MARCA.md`): REMAX sin barra; REMAX solo lleva ® una vez por pieza, "REMAX SOL" nunca; no imitar el logo con una tipografía (archivo oficial o nombre en texto plano); solo colores de la paleta; Montserrat en la web; el sol va en rojo primario, separado del nombre y con poca presencia (RAU pidió que no compita con el logo: hoy es solo el ícono de la pestaña). La portada muestra nombre, dirección, teléfono, mail, el corredor responsable con su matrícula (y el de CABA), el disclaimer legal de RAU, un enlace a www.remax.com.ar y "Cada oficina es de propiedad y gestión independiente." Antes de abrirla al público, RAU la tiene que aprobar (ver README). Todo mail a RAU va con copia a gestion@remax.com.ar.
 
 ## Contenido
 - Español rioplatense con voseo, tono cercano y claro.

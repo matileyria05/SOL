@@ -11,6 +11,9 @@
   --azul-puente: #0c2749;
   --azul-oscuro: #000e35;
   --celeste: #a3d4f2;
+  /* líneas finas: carbón translúcido, sin grises fuera de la paleta */
+  --linea: rgba(35,35,35,.15);
+  --linea-fuerte: rgba(35,35,35,.45);
 
   --letra: "Montserrat", Arial, sans-serif;
   --ancho: 72rem;
@@ -46,12 +49,13 @@ a { color: var(--azul); }
   padding: .9rem var(--margen);
   padding-inline: max(var(--margen), calc((100% - var(--ancho)) / 2));
   background: rgba(255,255,255,.96);
-  border-bottom: 1px solid #e6e6e6;
+  border-bottom: 1px solid var(--linea);
 }
 /* Sin el archivo oficial, el nombre va en texto plano: no se imita el logo. */
 .marca { font-weight: 600; font-size: 1.05rem; color: var(--negro); text-decoration: none; }
-.marca img { display: block; height: 3.2rem; width: auto; }
-@media (max-width: 700px) { .marca img { height: 2.8rem; } }
+/* El logo oficial, con el globo bien visible: no se recolorea ni se recorta. */
+.marca img { display: block; height: 4.4rem; width: auto; }
+@media (max-width: 700px) { .marca img { height: 3.6rem; } }
 .menu { display: flex; gap: 1.75rem; align-items: center; }
 .menu a {
   color: var(--carbon); text-decoration: none; font-weight: 500; font-size: .95rem;
@@ -67,12 +71,12 @@ a { color: var(--azul); }
 /* ---------- portada ---------- */
 .portada {
   position: relative; overflow: hidden;
-  min-height: min(88vh, 52rem);
+  min-height: min(80vh, 46rem);
   display: flex; align-items: center;
   padding: clamp(3rem, 8vw, 6rem) var(--margen);
   padding-left: max(var(--margen), calc((100% - var(--ancho)) / 2));
 }
-.portada-texto { position: relative; z-index: 1; max-width: 41rem; }
+.portada-texto { position: relative; z-index: 1; max-width: min(41rem, 56%); }
 .portada h1 {
   margin: 0 0 1.5rem;
   font-size: clamp(2.5rem, 5.6vw, 4.6rem);
@@ -83,18 +87,12 @@ a { color: var(--azul); }
 }
 .bajada { font-size: clamp(1.05rem, 1.6vw, 1.25rem); font-weight: 400; max-width: 36rem; margin: 0 0 2.75rem; }
 
-/* El sol: grande, cortado por el borde derecho, separado del nombre. */
-.sol {
+/* El logo oficial de la oficina, con el globo, a la derecha de la portada. Sin efectos ni recortes. */
+.portada-logo {
   position: absolute;
-  width: clamp(26rem, 62vw, 56rem); height: auto;
-  right: clamp(-28rem, -18vw, -8rem);
-  top: 50%;
-  transform: translateY(-50%);
-  animation: amanecer 2.4s cubic-bezier(.2,.7,.2,1) both;
-}
-@keyframes amanecer {
-  from { opacity: 0; transform: translateY(-38%) rotate(-24deg); }
-  to   { opacity: 1; transform: translateY(-50%) rotate(0); }
+  width: clamp(16rem, 30vw, 27rem); height: auto;
+  right: max(var(--margen), calc((100% - var(--ancho)) / 2));
+  top: 50%; transform: translateY(-50%);
 }
 
 .puertas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; max-width: 44rem; }
@@ -159,25 +157,25 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--negr
 /* formularios */
 .formulario {
   background: var(--blanco);
-  border: 1px solid #dcdcdc; border-top: 4px solid var(--rojo);
+  border: 1px solid var(--linea); border-top: 4px solid var(--rojo);
   padding: clamp(1.5rem, 3vw, 2.25rem);
 }
 .formulario label { display: block; font-weight: 600; font-size: .9rem; color: var(--negro); margin-bottom: 1rem; }
 .formulario input, .formulario select, .formulario textarea {
   display: block; width: 100%; margin-top: .4rem;
   font: 400 1rem/1.4 var(--letra); color: var(--carbon);
-  padding: .75rem .85rem; border: 1px solid #b9b9b9; border-radius: .35rem; background: var(--blanco);
+  padding: .75rem .85rem; border: 1px solid var(--linea-fuerte); border-radius: .35rem; background: var(--blanco);
 }
 .formulario input:focus, .formulario select:focus, .formulario textarea:focus { outline: 2px solid var(--azul); outline-offset: 0; border-color: var(--azul); }
 .formulario [aria-invalid="true"] { border-color: var(--rojo-puente); }
 .formulario .fila { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.opcional { font-weight: 400; color: #666; }
+.opcional { font-weight: 400; color: var(--carbon); }
 .formulario .boton { width: 100%; margin-top: .5rem; }
 .aviso { min-height: 1.4em; margin: 1rem 0 0; font-size: .92rem; }
 .aviso.error { color: var(--rojo-puente); font-weight: 600; }
 
 /* sumate */
-.sumate { background: var(--azul-oscuro); color: #e9ecf5; }
+.sumate { background: var(--azul-oscuro); color: var(--crema); }
 .sumate h2 { color: var(--blanco); }
 .sumate .formulario { color: var(--carbon); border-top-color: var(--rojo); border-color: transparent; }
 .beneficios { list-style: none; padding: 0; margin: 0; max-width: 38rem; }
@@ -202,17 +200,17 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--negr
 .contacto .boton-claro { background: var(--azul); color: var(--blanco); border-color: var(--azul); }
 .contacto .boton-claro:hover { background: var(--azul-puente); border-color: var(--azul-puente); }
 .datos { margin: 0; }
-.datos div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid #ddd8c8; }
-.datos div:first-child { border-top: 1px solid #ddd8c8; }
+.datos div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--linea); }
+.datos div:first-child { border-top: 1px solid var(--linea); }
 .datos dt { font-weight: 700; color: var(--negro); }
 .datos dd { margin: 0; }
 
 /* pie */
-.pie { background: var(--negro); color: #cfcfcf; padding: 3rem var(--margen); font-size: .92rem; }
+.pie { background: var(--negro); color: var(--crema); padding: 3rem var(--margen); font-size: .92rem; }
 .pie p { margin: .3rem 0; }
 .pie-marca { color: var(--blanco); font-weight: 700; font-size: 1.1rem; margin-bottom: .75rem !important; }
-.pie .pendiente { background: #3a4a5c; color: var(--blanco); }
-.sep { color: #666; margin: 0 .4rem; }
+.pie .pendiente { background: var(--azul-puente); color: var(--blanco); }
+.sep { color: var(--crema); opacity: .5; margin: 0 .4rem; }
 .disclaimer { margin-top: 1rem !important; max-width: 70ch; font-size: .85rem; line-height: 1.5; }
 .leyenda { margin-top: 1.25rem !important; color: var(--blanco); }
 
@@ -236,7 +234,7 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--negr
   .menu {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; align-items: stretch; gap: 0;
-    background: var(--blanco); border-bottom: 1px solid #e6e6e6; padding: .5rem var(--margen) 1.25rem;
+    background: var(--blanco); border-bottom: 1px solid var(--linea); padding: .5rem var(--margen) 1.25rem;
   }
   .menu.abierto { display: flex; }
   .menu.menu-simple {
@@ -244,15 +242,14 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--negr
     background: none; border: 0; padding: 0;
   }
   .menu.menu-simple a { border-bottom: 0; padding: .25rem 0; }
-  .menu a { padding: .8rem 0; border-bottom: 1px solid #eee; }
+  .menu a { padding: .8rem 0; border-bottom: 1px solid var(--linea); }
   .menu .menu-contacto { text-align: center; margin-top: 1rem; }
   .dos-columnas { grid-template-columns: 1fr; }
   .puertas { grid-template-columns: 1fr; }
   .puerta { margin-right: 0; padding-right: 0; }
   .portada { align-items: flex-start; min-height: 0; }
-  .sol { width: 19rem; right: -8rem; top: .5rem; transform: none; animation-name: amanecer-cel; }
-  @keyframes amanecer-cel { from { opacity: 0; transform: rotate(-24deg); } to { opacity: 1; transform: rotate(0); } }
-  .portada-texto { padding-top: 13rem; }
+  .portada-logo { display: none; }
+  .portada-texto { max-width: none; }
 }
 @media (max-width: 480px) {
   .formulario .fila { grid-template-columns: 1fr; gap: 0; }
@@ -264,5 +261,4 @@ h3 { margin: 0 0 1.25rem; font-size: 1.3rem; font-weight: 700; color: var(--negr
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .sol { animation: none; }
 }
