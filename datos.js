@@ -7,9 +7,9 @@ window.SOL = {
   // Ej.: "img/logo-oficina.svg". Mientras esté en null, el encabezado muestra el nombre en texto plano.
   logo: "img/logo-oficina.svg",
   direccion: "Av. América 256, Sáenz Peña",
-  telefono: "11 3597-6731",
-  telefonoLink: "+5491135976731", // para llamar tocando el número: +54 9 y el número sin 0 ni 15
-  whatsapp: "5491135976731", // solo números, con 549 y característica
+  telefono: "11 2476-2182",
+  telefonoLink: "+5491124762182", // para llamar tocando el número: +54 9 y el número sin 0 ni 15
+  whatsapp: "5491124762182", // solo números, con 549 y característica
   mail: "sol@remax.com.ar",   // casilla oficial que dio RAU; info@remax-sol.com.ar se reenvía ahí
   instagram: "remaxsol.argentina", // usuario sin @
   horario: "Lunes a viernes de 9:30 a 19 h. Sábados de 10 a 13 h.",
