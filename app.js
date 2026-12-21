@@ -86,14 +86,15 @@
     }
   });
 
-  // Equipo
-  var lista = document.querySelector("[data-equipo]");
-  if (lista) {
-    (D.equipo || []).forEach(function (p) {
+  // Equipo: staff y agentes
+  function pintarPersonas(lista, personas) {
+    if (!lista) return;
+    (personas || []).forEach(function (p) {
       var li = document.createElement("li"); li.className = "persona";
       if (p.foto) {
         var img = document.createElement("img");
         img.className = "persona-foto"; img.src = p.foto; img.alt = ""; img.loading = "lazy";
+        img.width = 800; img.height = 1000;
         li.appendChild(img);
       } else {
         var ini = document.createElement("div");
@@ -106,6 +107,10 @@
       lista.appendChild(li);
     });
   }
+  pintarPersonas(document.querySelector("[data-equipo]"), D.equipo);
+  pintarPersonas(document.querySelector("[data-agentes]"), D.agentes);
+  var bloqueAgentes = document.querySelector("[data-bloque-agentes]");
+  if (bloqueAgentes && !(D.agentes || []).length) bloqueAgentes.hidden = true;
 
   // Formularios: arman el mensaje y lo abren en WhatsApp (o mail).
   var ENCABEZADOS = {

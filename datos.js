@@ -20,7 +20,7 @@ window.SOL = {
   corredorCaba: "Ricardo Alejandro Portal", // corredor para operaciones en la Ciudad de Buenos Aires
   matriculaCaba: "CUCICBA 8479",
 
-  // Equipo: se muestra en "Equipo". Foto opcional (ruta dentro de img/equipo/).
+  // Staff: se muestra en "Equipo", arriba de los agentes. Foto opcional (ruta dentro de img/equipo/).
   // { nombre: "Nombre Apellido", rol: "Agente inmobiliario", foto: "img/equipo/nombre.jpg" }
   equipo: [
     { nombre: "Lucas Leyría", rol: "Broker, martillero y corredor público" },
@@ -28,5 +28,21 @@ window.SOL = {
     { nombre: "Amneris Diaz", rol: "Legales: abogada, escribana y coach legal inmobiliaria" },
     { nombre: "Matías Leyría", rol: "Contables, asesoramiento, contenidos e internet" },
     { nombre: "Ana María Rizzi", rol: "Recepción y organización" }
+  ],
+
+  // Agentes: se muestran debajo del staff, en orden alfabético por apellido. Fotos solo con permiso de cada persona.
+  agentes: [
+    { nombre: "Federico Alfonso", rol: "Agente inmobiliario", foto: "img/equipo/federico-alfonso.jpg" },
+    { nombre: "Martín Assad", rol: "Agente inmobiliario", foto: "img/equipo/martin-assad.jpg" },
+    { nombre: "Juan José Casaglia", rol: "Agente inmobiliario", foto: "img/equipo/juan-jose-casaglia.jpg" },
+    { nombre: "Matías Ferraro", rol: "Agente inmobiliario", foto: "img/equipo/matias-ferraro.jpg" },
+    { nombre: "Florencia Fontana", rol: "Agente inmobiliario", foto: "img/equipo/florencia-fontana.jpg" },
+    { nombre: "Mateo Gómez", rol: "Agente inmobiliario", foto: "img/equipo/mateo-gomez.jpg" },
+    { nombre: "Juan Iozzolino", rol: "Agente inmobiliario", foto: "img/equipo/juan-iozzolino.jpg" },
+    { nombre: "Gastón Petrola", rol: "Agente inmobiliario", foto: "img/equipo/gaston-petrola.jpg" },
+    { nombre: "Pablo Petrola", rol: "Agente inmobiliario", foto: "img/equipo/pablo-petrola.jpg" },
+    { nombre: "Mariano Prieto", rol: "Agente inmobiliario", foto: "img/equipo/mariano-prieto.jpg" },
+    { nombre: "Matías Rizzi", rol: "Agente inmobiliario", foto: "img/equipo/matias-rizzi.jpg" },
+    { nombre: "Silvina Sanabria", rol: "Agente inmobiliario", foto: "img/equipo/silvina-sanabria.jpg" }
   ]
 };
