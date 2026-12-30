@@ -15,7 +15,7 @@ Sitio de la oficina para clientes y futuros agentes: propiedades (enlace al port
 
 ## Formularios
 
-Los formularios de ACM y de agentes no guardan datos en ningún servidor: arman el mensaje y lo abren en el WhatsApp de la oficina (o en el mail, si no hay WhatsApp cargado). La persona lo envía desde su teléfono.
+Los formularios de ACM, de búsqueda ("Decinos qué buscás", en Propiedades) y de agentes no guardan datos en ningún servidor: arman el mensaje y lo abren en el WhatsApp de la oficina (o en el mail, si no hay WhatsApp cargado). La persona lo envía desde su teléfono.
 
 ## Antes de publicar con dominio propio
 

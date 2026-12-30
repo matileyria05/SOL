@@ -115,11 +115,14 @@
   // Formularios: arman el mensaje y lo abren en WhatsApp (o mail).
   var ENCABEZADOS = {
     acm: "Hola, quiero pedir un ACM (análisis comparativo de mercado) de mi propiedad.",
-    agente: "Hola, me interesa sumarme como agente a REMAX SOL."
+    agente: "Hola, me interesa sumarme como agente a REMAX SOL.",
+    busqueda: "Hola, estoy buscando una propiedad. Les dejo lo que necesito."
   };
   var ETIQUETAS = {
     nombre: "Nombre", telefono: "Teléfono", direccion: "Dirección", tipo: "Tipo",
-    operacion: "Quiero", experiencia: "Experiencia", comentario: "Comentario"
+    operacion: "Quiero", experiencia: "Experiencia", comentario: "Comentario",
+    busca: "Quiero", zonas: "Zonas", ambientes: "Ambientes", presupuesto: "Presupuesto máximo",
+    credito: "Crédito hipotecario"
   };
 
   document.querySelectorAll("[data-formulario]").forEach(function (form) {
